@@ -1,8 +1,8 @@
 {
   "meta": {
     "description": "日本語J-STAGE RSS・英語Oxford/Project MUSE RSSとCrossref DOI書誌（計50誌）を週次照会する論文アーカイブ。",
-    "updated_at": "2026-11-17T05:09:02+00:00",
-    "new_last_run": 6,
+    "updated_at": "2026-11-23T02:42:41+00:00",
+    "new_last_run": 4,
     "sources_ok": 46,
     "sources_failed": 4,
     "last_status": "一部RSS取得失敗",
@@ -598,6 +598,106 @@
         "physiognomy"
       ],
       "discovered_at": "2026-11-17",
+      "source": "Crossref RSS（書誌情報）",
+      "status": "自動発見候補"
+    },
+    {
+      "title": "Alchemische Labore: Texte, Praktiken und materielle Hinterlassenschaften / Alchemical Laboratories: Texts, Practices, Material Relics, edited by Sarah Lang with Michael Fröstl and Patrick Fiska",
+      "url": "https://doi.org/10.1163/15733823-00012353",
+      "authors": [
+        "Anja-Silvia Goeing"
+      ],
+      "journal": "Early Science and Medicine",
+      "published": "2026",
+      "date": "2026-11-17",
+      "doi": "10.1163/15733823-00012353",
+      "language": "en",
+      "provider": "Crossref",
+      "id": "doi:10.1163/15733823-00012353",
+      "score": 46,
+      "tags": [
+        "錬金術・魔術・秘教"
+      ],
+      "matched_terms": [
+        "alchemical"
+      ],
+      "discovered_at": "2026-11-23",
+      "source": "Crossref RSS（書誌情報）",
+      "status": "自動発見候補"
+    },
+    {
+      "title": "Introduction: Computational Approaches to the Histories of Alchemy and Chemistry",
+      "url": "https://doi.org/10.1080/00026980.2026.2709974",
+      "authors": [
+        "Farzad Mahootian",
+        "Sarah A. Lang",
+        "Guillermo Restrepo"
+      ],
+      "journal": "Ambix",
+      "published": "2026",
+      "date": "2026-8-12",
+      "doi": "10.1080/00026980.2026.2709974",
+      "language": "en",
+      "provider": "Crossref",
+      "id": "doi:10.1080/00026980.2026.2709974",
+      "score": 46,
+      "tags": [
+        "錬金術・魔術・秘教"
+      ],
+      "matched_terms": [
+        "alchemy"
+      ],
+      "discovered_at": "2026-11-23",
+      "source": "Crossref RSS（書誌情報）",
+      "status": "自動発見候補"
+    },
+    {
+      "title": "An Alchemical Prima Materia for the Digital Age: Making the Early Modern Latin Alchemical Prints (EMLAP) Dataset",
+      "url": "https://doi.org/10.1080/00026980.2026.2668735",
+      "authors": [
+        "Georgiana D. Hedesan",
+        "Petr Pavlas",
+        "Vojteˇch Kaše"
+      ],
+      "journal": "Ambix",
+      "published": "2026",
+      "date": "2026-6-25",
+      "doi": "10.1080/00026980.2026.2668735",
+      "language": "en",
+      "provider": "Crossref",
+      "id": "doi:10.1080/00026980.2026.2668735",
+      "score": 46,
+      "tags": [
+        "錬金術・魔術・秘教"
+      ],
+      "matched_terms": [
+        "alchemical"
+      ],
+      "discovered_at": "2026-11-23",
+      "source": "Crossref RSS（書誌情報）",
+      "status": "自動発見候補"
+    },
+    {
+      "title": "Occult: Decoding the Visual Culture of Mysticism, Magic & Divination",
+      "url": "https://doi.org/10.1080/00026980.2026.2678769",
+      "authors": [
+        "Jennifer M. Rampling"
+      ],
+      "journal": "Ambix",
+      "published": "2026",
+      "date": "2026-6-22",
+      "doi": "10.1080/00026980.2026.2678769",
+      "language": "en",
+      "provider": "Crossref",
+      "id": "doi:10.1080/00026980.2026.2678769",
+      "score": 46,
+      "tags": [
+        "錬金術・魔術・秘教"
+      ],
+      "matched_terms": [
+        "divination"
+      ],
+      "discovered_at": "2026-11-23",
       "source": "Crossref RSS（書誌情報）",
       "status": "自動発見候補"
     }
