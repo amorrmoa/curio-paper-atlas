@@ -1,8 +1,8 @@
 {
   "meta": {
     "description": "日本語J-STAGE RSS・英語Oxford/Project MUSE RSSとCrossref DOI書誌（計50誌）を週次照会する論文アーカイブ。",
-    "updated_at": "2026-11-23T02:42:41+00:00",
-    "new_last_run": 4,
+    "updated_at": "2026-11-30T02:47:47+00:00",
+    "new_last_run": 2,
     "sources_ok": 46,
     "sources_failed": 4,
     "last_status": "一部RSS取得失敗",
@@ -698,6 +698,53 @@
         "divination"
       ],
       "discovered_at": "2026-11-23",
+      "source": "Crossref RSS（書誌情報）",
+      "status": "自動発見候補"
+    },
+    {
+      "title": "Society for the History of Alchemy and Chemistry Award Scheme 2026",
+      "url": "https://doi.org/10.1080/00026980.2025.2591295",
+      "authors": [],
+      "journal": "Ambix",
+      "published": "2025",
+      "date": "2025-12",
+      "doi": "10.1080/00026980.2025.2591295",
+      "language": "en",
+      "provider": "Crossref",
+      "id": "doi:10.1080/00026980.2025.2591295",
+      "score": 46,
+      "tags": [
+        "錬金術・魔術・秘教"
+      ],
+      "matched_terms": [
+        "alchemy"
+      ],
+      "discovered_at": "2026-11-30",
+      "source": "Crossref RSS（書誌情報）",
+      "status": "自動発見候補"
+    },
+    {
+      "title": "Alchemy, the Vernacular, and Text Production in Late Medieval England: Presentation Strategies in Trinity College, Cambridge, MSS O.5.31 and R.14.37",
+      "url": "https://doi.org/10.1080/00026980.2025.2555709",
+      "authors": [
+        "Peter J. Grund",
+        "Sara Norja"
+      ],
+      "journal": "Ambix",
+      "published": "2025",
+      "date": "2025-11-11",
+      "doi": "10.1080/00026980.2025.2555709",
+      "language": "en",
+      "provider": "Crossref",
+      "id": "doi:10.1080/00026980.2025.2555709",
+      "score": 46,
+      "tags": [
+        "錬金術・魔術・秘教"
+      ],
+      "matched_terms": [
+        "alchemy"
+      ],
+      "discovered_at": "2026-11-30",
       "source": "Crossref RSS（書誌情報）",
       "status": "自動発見候補"
     }
